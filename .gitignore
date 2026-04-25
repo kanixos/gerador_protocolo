@@ -1,0 +1,9 @@
+# Google Cloud Credentials
+credenciais.json
+
+# Banco de dados local
+banco_protocolos.csv
+
+# Python
+__pycache__/
+*.pyc
